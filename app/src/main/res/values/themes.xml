@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.RelebohileMarupingFarmCareSystem" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#4CAF50</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorControlActivated">#4CAF50</item>
+    </style>
+
+    <style name="Theme.RelebohileMarupingFarmCareSystem" parent="Base.Theme.RelebohileMarupingFarmCareSystem" />
+</resources>
